@@ -1,0 +1,14 @@
+[package]
+name = "pomodoro-timer"
+version = "1.0.0"
+
+[addresses]
+pomodoro_timer = "_"
+
+[dev-addresses]
+pomodoro_timer = "0x123"
+
+[dependencies.AptosFramework]
+git = "https://github.com/aptos-labs/aptos-framework.git"
+rev = "mainnet"
+subdir = "aptos-framework"
